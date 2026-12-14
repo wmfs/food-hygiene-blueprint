@@ -1,3 +1,32 @@
+## [1.8.1](https://github.com/wmfs/food-hygiene-blueprint/compare/v1.8.0...v1.8.1) (2026-12-14)
+
+### Bug Fix(es) :bug:
+
+* [sc-34748] Chip topSpacing to spacing ([#1181](https://github.com/wmfs/food-hygiene-blueprint/issues/1181)) ([30d6ff5](https://github.com/wmfs/food-hygiene-blueprint/commit/30d6ff5742637af602bafe70e1db1f015b3b9095))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1163](https://github.com/wmfs/food-hygiene-blueprint/issues/1163)) ([e9ce53b](https://github.com/wmfs/food-hygiene-blueprint/commit/e9ce53b9a49e43c591a57839e6731732d51488e1))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1164](https://github.com/wmfs/food-hygiene-blueprint/issues/1164)) ([171fba5](https://github.com/wmfs/food-hygiene-blueprint/commit/171fba5551705cc10d68d987b74feeffee1a9cfa))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1165](https://github.com/wmfs/food-hygiene-blueprint/issues/1165)) ([1bf1508](https://github.com/wmfs/food-hygiene-blueprint/commit/1bf15086e4984ede9fb8a5611cca2de0d342b0c2))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1167](https://github.com/wmfs/food-hygiene-blueprint/issues/1167)) ([666ea20](https://github.com/wmfs/food-hygiene-blueprint/commit/666ea2070ed321a92fe237f58b9a24866259f45f))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1171](https://github.com/wmfs/food-hygiene-blueprint/issues/1171)) ([b6ae1f1](https://github.com/wmfs/food-hygiene-blueprint/commit/b6ae1f18da33bf88ce24d2c61afc2b25fa8df0a3))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1172](https://github.com/wmfs/food-hygiene-blueprint/issues/1172)) ([88591b1](https://github.com/wmfs/food-hygiene-blueprint/commit/88591b1974ed6105ced3a0ee5c34c91041d340e0))
+* **deps-dev:** update dependency @wmfs/tymly to v1.327.0 ([#1166](https://github.com/wmfs/food-hygiene-blueprint/issues/1166)) ([ca2cfed](https://github.com/wmfs/food-hygiene-blueprint/commit/ca2cfedab6fcabaddf3550a82aa20cdd26abf6d0))
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#1170](https://github.com/wmfs/food-hygiene-blueprint/issues/1170)) ([0768651](https://github.com/wmfs/food-hygiene-blueprint/commit/0768651db5c6e27cba2354e151dfad30a12a0d58))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#1177](https://github.com/wmfs/food-hygiene-blueprint/issues/1177)) ([048da01](https://github.com/wmfs/food-hygiene-blueprint/commit/048da01f8ca73ce3a4e77256ad69554bbfcb6016))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.58.0 ([#1169](https://github.com/wmfs/food-hygiene-blueprint/issues/1169)) ([df5fd9e](https://github.com/wmfs/food-hygiene-blueprint/commit/df5fd9e25a7ac20ee88744dd2ae88db75f6d6c56))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.356.0 ([#1173](https://github.com/wmfs/food-hygiene-blueprint/issues/1173)) ([ebcaa97](https://github.com/wmfs/food-hygiene-blueprint/commit/ebcaa97ad188b9f3cff211111b815324cb49ca7e))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.357.0 ([#1175](https://github.com/wmfs/food-hygiene-blueprint/issues/1175)) ([e91b43a](https://github.com/wmfs/food-hygiene-blueprint/commit/e91b43a7cbf5b4d5723f03687fa32d189c99ccd3))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#1178](https://github.com/wmfs/food-hygiene-blueprint/issues/1178)) ([4103f84](https://github.com/wmfs/food-hygiene-blueprint/commit/4103f845c60d92ad48b146a687ac65a502f0d1b1))
+* **deps-dev:** update dependency rimraf to v6.1.4 ([#1168](https://github.com/wmfs/food-hygiene-blueprint/issues/1168)) ([d111fc9](https://github.com/wmfs/food-hygiene-blueprint/commit/d111fc9e9ece28d487ce190939b1eebb00c13675))
+* **deps-dev:** update dependency semantic-release to v26 ([#1179](https://github.com/wmfs/food-hygiene-blueprint/issues/1179)) ([2eb66a1](https://github.com/wmfs/food-hygiene-blueprint/commit/2eb66a152070e4e11b793e24db800344255ef3f8))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([cc3ee91](https://github.com/wmfs/food-hygiene-blueprint/commit/cc3ee913421e91d23c6af3c3caf9d0e5129b1991))
+* use wmfs/tymly-ci@1 [sc-34622] ([#1176](https://github.com/wmfs/food-hygiene-blueprint/issues/1176)) ([293dcb5](https://github.com/wmfs/food-hygiene-blueprint/commit/293dcb5dc584e3a32287b0f7ce7c64658d06ef91))
+
 ## [1.8.0](https://github.com/wmfs/food-hygiene-blueprint/compare/v1.7.0...v1.8.0) (2026-11-02)
 
 ### Build system dependencies :hammer:
