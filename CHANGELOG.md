@@ -1,3 +1,9 @@
+## [1.9.0](https://github.com/wmfs/food-hygiene-blueprint/compare/v1.8.1...v1.9.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-35335] Card titles and headings move to templateMeta for the page header ([#1182](https://github.com/wmfs/food-hygiene-blueprint/issues/1182)) ([049591f](https://github.com/wmfs/food-hygiene-blueprint/commit/049591f5c6c3230fb829d8cbc35f00b16131df98))
+
 ## [1.8.1](https://github.com/wmfs/food-hygiene-blueprint/compare/v1.8.0...v1.8.1) (2026-12-14)
 
 ### Bug Fix(es) :bug:
