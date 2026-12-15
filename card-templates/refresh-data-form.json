@@ -1,25 +1,11 @@
 {
   "templateMeta": {
     "name": "refresh-data-form",
-    "title": "Refresh Food Standards Agency Data via CSV File",
+    "title": "Refresh Food Standards Agency Data",
     "category": "fsa"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Container",
-      "color": "accent",
-      "spacing": "none",
-      "items": [
-        {
-          "type": "TextBlock",
-          "weight": "bolder",
-          "size": "medium",
-          "spacing": "none",
-          "text": "Refresh Food Standards Agency Data"
-        }
-      ]
-    },
     {
       "type": "Collapsible",
       "title": "Previous Imports",
