@@ -1,3 +1,15 @@
+## [1.10.0](https://github.com/wmfs/food-hygiene-blueprint/compare/v1.9.0...v1.10.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-34765] Chip → Tag and TagGroup, and Icon size and altText ([#1185](https://github.com/wmfs/food-hygiene-blueprint/issues/1185)) ([6dc90aa](https://github.com/wmfs/food-hygiene-blueprint/commit/6dc90aa7143cb6adb66c8bcfab90c88b40878d2e))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.337.0 ([#1184](https://github.com/wmfs/food-hygiene-blueprint/issues/1184)) ([6211432](https://github.com/wmfs/food-hygiene-blueprint/commit/62114321abfaad52ed846c29954de5e983b5fdfa))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.59.0 ([#1183](https://github.com/wmfs/food-hygiene-blueprint/issues/1183)) ([8844ab0](https://github.com/wmfs/food-hygiene-blueprint/commit/8844ab0802d7a259988b942914b72717dd6f00a1))
+* **deps-dev:** update devdependencies (non-major) ([#1180](https://github.com/wmfs/food-hygiene-blueprint/issues/1180)) ([447a10b](https://github.com/wmfs/food-hygiene-blueprint/commit/447a10b71539e302d34b28b4883ac1e4e458a8bc))
+
 ## [1.9.0](https://github.com/wmfs/food-hygiene-blueprint/compare/v1.8.1...v1.9.0) (2026-12-15)
 
 ### New Feature(s) :rocket:
