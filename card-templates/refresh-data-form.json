@@ -25,14 +25,14 @@
                   {
                     "type": "Tag",
                     "showWhen": "item.complete === true",
-                    "colour": "good",
+                    "color": "good",
                     "spacing": "none",
                     "text": "Complete"
                   },
                   {
                     "type": "Tag",
                     "showWhen": "item.complete !== true",
-                    "colour": "warning",
+                    "color": "warning",
                     "spacing": "none",
                     "text": "Incomplete"
                   }
