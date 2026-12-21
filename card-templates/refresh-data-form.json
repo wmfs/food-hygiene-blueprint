@@ -23,17 +23,15 @@
                 "spacing": "none",
                 "items": [
                   {
-                    "type": "Chip",
+                    "type": "Tag",
                     "showWhen": "item.complete === true",
-                    "style": "badge",
                     "color": "good",
                     "spacing": "none",
                     "text": "Complete"
                   },
                   {
-                    "type": "Chip",
+                    "type": "Tag",
                     "showWhen": "item.complete !== true",
-                    "style": "badge",
                     "color": "warning",
                     "spacing": "none",
                     "text": "Incomplete"
