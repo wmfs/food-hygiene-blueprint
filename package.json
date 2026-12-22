@@ -38,10 +38,10 @@
     "@semantic-release/release-notes-generator": "14.1.1",
     "@semantic-release/git": "11.0.1",
     "@semantic-release/exec": "7.1.0",
-    "@wmfs/tymly-etl-plugin": "1.195.0",
+    "@wmfs/tymly-etl-plugin": "1.196.0",
     "@wmfs/tymly": "1.337.0",
     "@wmfs/tymly-pg-plugin": "1.357.0",
-    "@wmfs/tymly-cardscript-plugin": "1.59.0",
+    "@wmfs/tymly-cardscript-plugin": "1.60.0",
     "@wmfs/tymly-test-helpers": "1.24.3"
   },
   "scripts": {
